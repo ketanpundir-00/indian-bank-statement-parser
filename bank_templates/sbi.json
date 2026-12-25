@@ -1,0 +1,16 @@
+{
+  "bank_name": "SBI",
+  "header_rows_to_skip": 0,
+  "footer_rows_to_skip": 0,
+  "column_map": {
+    "Txn Date": "date",
+    "Value Date": "value_date",
+    "Description": "description",
+    "Ref No./Cheque No.": "ref_no",
+    "Debit": "debit",
+    "Credit": "credit",
+    "Balance": "balance"
+  },
+  "date_format": "%d %b %Y",
+  "amount_remove_chars": [",", " "]
+}
